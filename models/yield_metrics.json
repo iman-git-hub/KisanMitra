@@ -1,0 +1,6 @@
+{
+    "model": "NumPy Multiple Linear Regression",
+    "MAE": 29945.861382940344,
+    "RMSE": 43441.290731318724,
+    "R2": 0.7435680641134431
+}

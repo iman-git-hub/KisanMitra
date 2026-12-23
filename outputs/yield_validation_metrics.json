@@ -1,0 +1,9 @@
+{
+    "training_period": "1990-2010",
+    "testing_period": "2011-2013",
+    "training_records": 24478,
+    "testing_records": 3764,
+    "MAE": 33737.1422980336,
+    "RMSE": 50601.436667444934,
+    "R2": 0.7238388129852444
+}
